@@ -3,6 +3,8 @@ config_version=5
 
 [application]
 
+config/quit_on_go_back=false
+
 config/name="Touch Breaker"
 config/description="Touch Breaker - a zero-asset, fully procedural brick-breaking arcade game by Mundy Morning Studios."
 run/main_scene="res://scenes/main.tscn"
